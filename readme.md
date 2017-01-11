@@ -8,3 +8,5 @@ This repro contains links to various tools developed and used by Microsoft SQL S
 ## SQL Nexus 
    This is data analysis tool. It analyzes data collected by pssdiag or Sqldiag. [SQL Nexus codeplex project](http://sqlnexus.codeplex.com/) (to be migrated to GitHub repro)
 
+## RML Utilities
+  RML Utilities process, aggregate and replay profiler trace files.  SQL Nexus depends on RML Utilities to process profiler traces.
