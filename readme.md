@@ -10,3 +10,6 @@ This repro contains links to various tools developed and used by Microsoft SQL S
 
 ## RML Utilities
   RML Utilities process, aggregate and replay profiler trace files.  SQL Nexus depends on RML Utilities to process profiler traces.
+
+License
+see license.md
